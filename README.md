@@ -1,47 +1,58 @@
-<div data-importer="border">
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&text=Tochka&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&textBg=false&theme=cobalt"  />
-</div>
+### `~ $ whoami`
 
-###
+```text
+sasha romanova — currently most of my work is done on git.ssis.nu/togethernet/togethernet-events
+location    stockholm
+site        tochkaico.org
+```
 
-<p data-importer="text" align="center">More at https://tochkaico.org</p>
+### `~ $ ls projects --sort=stars`
 
-###
+<table>
+<thead><tr><th align="left">Project</th><th align="left">About</th><th align="right">★</th></tr></thead>
+<tbody>
+<tr><td align="left"><a href="https://github.com/TochkaIco/SSIS-Togethernet-events">SSIS-Togethernet-events</a></td><td align="left">This is the original repo of the main hub for the Togethernet org at Stockholm Science &amp; Innovation School</td><td align="right">2</td></tr>
+</tbody>
+</table>
 
-<br clear="both">
+### `~ $ cat stack.txt`
 
-<div data-importer="techs" align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" height="40" alt="laravel logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/svelte/svelte-original.svg" height="40" alt="svelte logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/argocd/argocd-original.svg" height="40" alt="argocd logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/redhatopenshift/EE0000" height="40" alt="redhatopenshift logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/k3s/FFC61C" height="40" alt="k3s logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="40" alt="kubernetes logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg" height="40" alt="gitlab logo"  />
-</div>
+```text
+blade       ████████████████████  57%
+php         ███████████           32%
+python      █                      4%
+javascript  █                      2%
+astro       █                      2%
+css         █                      1%
+```
 
-###
+### `~ $ ls -t projects | head -5`
 
-<div data-importer="stats" align="center">
-  <img src="https://raw.githubusercontent.com/TochkaIco/TochkaIco/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=8&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
-</div>
+```text
+2026-11-29  SSIS-Togethernet-events
+```
 
-###
+### `~ $ stats`
 
-<picture data-importer="pacman">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TochkaIco/TochkaIco/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TochkaIco/TochkaIco/pacman-output/pacman-contribution-graph.svg?game=pacman">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/TochkaIco/TochkaIco/pacman-output/pacman-contribution-graph.svg?game=pacman">
-</picture>
+```text
+repositories   13
+stars          2
+followers      7
+contributions  613 (last 12 months)
+```
 
-###
+### `~ $ contact`
+
+<a href="https://github.com/tochkaico">GitHub</a> · <a href="https://git.tochkaico.org/tochkaico">Personal Git Server</a> · <a href="https://tochkaico.org">Website</a>
+
+<!-- gitskins:architecture -->
+### How [SSIS-Togethernet-events](https://github.com/TochkaIco/SSIS-Togethernet-events) works
+
+Togethernet Events is a Laravel and Livewire platform for organizing club events, registrations, meetings, and the QR-Tag game.
+
+<a href="https://github.com/TochkaIco/SSIS-Togethernet-events"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/repo-diagram/image?owner=TochkaIco&amp;repo=SSIS-Togethernet-events&amp;theme=dark&amp;v=1796336638146">
+  <img alt="Architecture diagram of TochkaIco/SSIS-Togethernet-events" src="https://www.gitskins.com/api/repo-diagram/image?owner=TochkaIco&amp;repo=SSIS-Togethernet-events&amp;theme=light&amp;v=1796336638146">
+</picture></a>
+
+<!-- /gitskins:architecture -->
