@@ -46,9 +46,9 @@ contributions  613 (last 12 months)
 <a href="https://github.com/tochkaico">GitHub</a> · <a href="https://git.tochkaico.org/tochkaico">Personal Git Server</a> · <a href="https://tochkaico.org">Website</a>
 
 <!-- gitskins:architecture -->
-### How [SSIS-Togethernet-events](https://github.com/TochkaIco/SSIS-Togethernet-events) works
+### How [Togethernet-Events](https://github.com/TochkaIco/SSIS-Togethernet-events) works
 
-Togethernet Events is a Laravel and Livewire platform for organizing club events, registrations, meetings, and the QR-Tag game.
+Togethernet Events is a Laravel and Livewire platform for organizing Togethernet events, registrations, meetings and other internal actions, LAN and QR-Tag.
 
 <a href="https://github.com/TochkaIco/SSIS-Togethernet-events"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/repo-diagram/image?owner=TochkaIco&amp;repo=SSIS-Togethernet-events&amp;theme=dark&amp;v=1796336638146">
