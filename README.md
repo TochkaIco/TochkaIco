@@ -1,7 +1,7 @@
 ### `~ $ whoami`
 
 ```text
-sasha romanova — currently most of my work is done on git.ssis.nu/togethernet/togethernet-events
+sasha romanova — a catgirl on the net
 location    stockholm
 site        tochkaico.org
 ```
